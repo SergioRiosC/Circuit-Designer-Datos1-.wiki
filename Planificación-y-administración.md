@@ -34,7 +34,11 @@ Valor: Alto
 1. Implementación de pantalla con compuertas arrastrables y entradas a agregar.   
 2. Lineas para conectar las entradas con las compuertas lógicas, simulaciones pequeñas y creación de tablas de verdad.
 3. Mejorar la simulación al agregar más compuertas a los circuitos pequeños, mostrar la tabla de verdad de los circuitos   
-4. Implementar el guardado de circuitos y mostrarlos junto con las compuertas.
+4. Implementar el guardado de circuitos y mostrarlos junto con las compuertas.   
+   
+   
+   
+[Índice](https://github.com/SergioRiosC/Circuit-Designer-Datos1-/wiki)
 
 
 
